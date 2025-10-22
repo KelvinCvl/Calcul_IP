@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|c:\\users\\kelvin\\documents\\bts\\ap\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\d\u00E9tails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\d\u00E9tails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\ap7_kelvinchauvel\\d\u00E9tails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\d\u00E9tails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|c:\\users\\kelvin\\documents\\bts\\ap\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|c:\\users\\kelvin\\documents\\bts\\ap\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\ap7_kelvinchauvel\\verif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\verif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|c:\\users\\kelvin\\documents\\bts\\ap\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\ap7_kelvinchauvel\\verif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49642508-21E1-47D1-9F81-ABFB5E486F19}|AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj|solutionrelative:ap7_kelvinchauvel\\verif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Program.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\Program.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Program.cs",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:47.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Verif.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Verif.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\Verif.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Verif.cs [Conception]",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\Verif.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:48.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Verif.cs",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Verif.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\Verif.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Verif.cs",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\Verif.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:48.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "D\u00E9tails.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\D\u00E9tails.cs [Design]",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\D\u00E9tails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:48.202Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "D\u00E9tails.cs",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\D\u00E9tails.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:48.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Global.cs",
+              "RelativeDocumentMoniker": "AP7_Kelvinchauvel\\Global.cs",
+              "ToolTip": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\Global.cs",
+              "RelativeToolTip": "AP7_Kelvinchauvel\\Global.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T20:09:48.209Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
