@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj": {}
+    "C:\\Users\\Kelvin\\Documents\\GitHub\\Calcul_IP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj": {
+    "C:\\Users\\Kelvin\\Documents\\GitHub\\Calcul_IP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj",
+        "projectUniqueName": "C:\\Users\\Kelvin\\Documents\\GitHub\\Calcul_IP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj",
         "projectName": "AP7_Kelvinchauvel",
-        "projectPath": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj",
+        "projectPath": "C:\\Users\\Kelvin\\Documents\\GitHub\\Calcul_IP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel.csproj",
         "packagesPath": "C:\\Users\\Kelvin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Kelvin\\Documents\\BTS\\AP\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\AP7_Kelvinchauvel\\obj\\",
+        "outputPath": "C:\\Users\\Kelvin\\Documents\\GitHub\\Calcul_IP\\AP7_Kelvinchauvel\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

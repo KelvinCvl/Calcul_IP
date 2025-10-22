@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AP7_Kelvinchauvel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b4dae4b3280a095ec44eb9b1c3d6df3781e4742")]
 [assembly: System.Reflection.AssemblyProductAttribute("AP7_Kelvinchauvel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AP7_Kelvinchauvel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
